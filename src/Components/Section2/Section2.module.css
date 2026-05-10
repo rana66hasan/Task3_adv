@@ -1,0 +1,43 @@
+.DivBaseSection2 {
+    margin: 94px 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.DivBaseSection2 .H3 {
+    font-family: var(--font_primary);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 39px;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+.DivBaseSection2 .PBase {
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-size: 15px;
+    color: #22222280;
+    opacity: 50%;
+}
+.DivFatherCards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+@media(max-width:1250px){
+    .DivBaseSection2{
+        margin: 65px 20px;
+        gap: 42px;
+    }
+}
+@media(max-width:920px){
+    .DivFatherCards{
+        flex-direction: column;
+    }
+    .DivBaseSection2{
+        align-items: center;
+    }
+}

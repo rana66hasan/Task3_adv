@@ -1,0 +1,9 @@
+.HeaderDivBase{
+    height:100vh;
+    overflow: hidden;
+}
+@media(max-width:795px){
+    .HeaderDivBase{
+        height: fit-content;
+    }
+}

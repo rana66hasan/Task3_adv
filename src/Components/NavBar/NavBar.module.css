@@ -1,0 +1,130 @@
+.FathernavBar , .DivBaseNav{
+    background-color: #EFF8FF;
+}
+
+.FathernavBarWhite {
+    background-color: white;
+}
+
+.ColorHome {
+    background-color: #EFF8FF;
+}
+
+.DivBaseNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 70px;
+}
+
+.DivBaseNav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.DivBaseNav ul li {
+    font-family: var(--font_primary);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #222222;
+}
+
+.DivBaseNav .ButtonBase {
+    width: 135px;
+    height: 38px;
+    padding: 13px 20px;
+    border-radius: 6px;
+    background-color: #025595;
+    font-family: var(--font_primary);
+    font-size: 14px;
+    font-weight: 400;
+    border: none;
+    color: white;
+    text-align: center;
+}
+
+.DivBase2Hidden {
+    display: none;
+    flex-direction: column;
+    gap: 32px;
+
+}
+
+.DivSubHidden {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 20px 0px 20px;
+}
+
+.sideBar {
+    display: none;
+}
+
+.DivSubHidden button {
+    border: none;
+    background-color: #EFF8FF;
+}
+
+.sideBar2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 65px;
+    width: 100%;
+    height: 625px;
+}
+
+.sideBar2 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+
+}
+
+.sideBar2 ul li {
+    height: 65px;
+    padding: 24px 92px 24px 20px;
+    border: 1px solid #000000;
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-size: 24px;
+    color: #222222;
+}
+
+.ButtonSub {
+    width: 175px;
+    height: 38px;
+    padding: 13px 20px;
+    border-radius: 6px;
+    background-color: #025595;
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    color: #F5F5F5;
+
+}
+.ImgHidden , .ImgHidden2{
+    display: none;
+}
+.DivSubHidden .ImgNav{
+    width: 45px;
+    height: 35px;
+}
+
+@media(max-width:900px) {
+    .DivBaseNav{
+        display: none;
+    }
+    .DivBase2Hidden{
+        display: flex;
+    }
+}

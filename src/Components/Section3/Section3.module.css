@@ -1,0 +1,71 @@
+.DivBaseSection3 {
+    width: 100vw;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.DivColor {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 5;
+    background-color: #000000;
+    opacity: 50%;
+}
+
+.DivBaseSection3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    z-index: -1;
+}
+
+.DivBaseSection3 div h2 {
+    font-family: var(--font_primary);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 70px;
+    color: #FFFFFF;
+}
+
+.DivBaseSection3 div p {
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 30px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: 58px;
+}
+
+.DivSubSection3 {
+    width: 606px;
+    position: absolute;
+    z-index: 6;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+@media(max-width:900px) {
+    .DivBaseSection3 div h2 {
+        font-size: 30px;
+    }
+
+    .DivBaseSection3 div p {
+        font-size: 15px;
+        margin: 15px;
+    }
+
+    .DivSubSection3 {
+        width: 338px;
+    }
+}

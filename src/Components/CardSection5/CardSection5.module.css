@@ -1,0 +1,23 @@
+.DivBaseCardSection5 img {
+    width: 388px;
+    height: 300px;
+    border-radius: 5px;
+}
+
+.DivBaseCardSection5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 31px;
+}
+
+@media(max-width:1360px) {
+    .DivBaseCardSection5 img {
+        width: 320px;
+        height: 235px;
+    }
+    .DivBaseCardSection5{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

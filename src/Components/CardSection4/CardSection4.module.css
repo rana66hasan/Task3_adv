@@ -1,0 +1,67 @@
+.DivBaseCardSection4 {
+    width: 482px;
+    height: 547px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px #0000001A;
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.DivBaseCardSection4 .P1 {
+    font-family: var(--font_primary);
+    font-weight: 600;
+    font-size: 18px;
+    color: #025595;
+    line-height: 29px;
+}
+
+.DivBaseCardSection4 .P2 {
+    font-family: var(--font_primary);
+    font-weight: 600;
+    font-size: 18px;
+    color: #222222;
+    line-height: 29px;
+}
+
+.DivBaseCardSection4 .Div1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.DivBaseCardSection4 .Div2 {
+    display: flex;
+    align-items: center;
+    gap: 13.5px;
+}
+
+.DivBaseCardSection4 .Div2 p {
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-size: 14px;
+    color: #222222;
+}
+
+@media(max-width:1636px) {
+    .DivBaseCardSection4 {
+        width: 382px;
+        height: 447px;
+    }
+}
+
+@media(max-width:400px) {
+    .DivBaseCardSection4 {
+        width: 320px;
+        height: 380px;
+    }
+
+    .P2 {
+        font-size: 16px;
+    }
+
+    .ImgBaseSection4 {
+        width: 288px;
+        height: 190px;
+    }
+}

@@ -1,0 +1,40 @@
+.DivBaesCards {
+    width: 380px;
+    height: 255px;
+    border-radius: 15px;
+    padding: 30px 20px;
+    gap: 10px;
+}
+
+.DivBaesCards h3 {
+    font-family: var(--font_primary);
+    font-weight: 600;
+    font-size: 22px;
+    color: #222222;
+    margin: 20px 0px 10px 0px;
+}
+
+.DivBaesCards p {
+    font-family: var(--font_primary);
+    font-weight: 400;
+    font-size: 14px;
+    color: #222222;
+    opacity: 50%;
+}
+
+.styleColor {
+    background-color: #025595;
+}
+
+.styleColor h3,
+.styleColor p {
+    color: white;
+}
+@media(max-width:1100px){
+    .DivBaesCards{
+        width: 320px;
+        height: 218px;
+        padding: 15px 10px;
+        border-radius: 10px;
+    }
+}
